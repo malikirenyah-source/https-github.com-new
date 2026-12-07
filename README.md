@@ -158,7 +158,7 @@
 
                 <div class="flex-1 text-center md:text-left">
                     <div class="inline-block bg-comicRed text-white font-comic tracking-wider text-sm px-3 py-0.5 rounded-full comic-border mb-2 shadow-comic-sm">
-                        EPISODE TERBARU • DESEMBER 2026
+                        EPISODE TERBARU • JANUARI 2027
                     </div>
                     <h2 class="font-comic text-3xl md:text-4xl tracking-wide text-inkBlack leading-tight">
                         DASHBOARD KESEKRETARIATAN DIGITAL
