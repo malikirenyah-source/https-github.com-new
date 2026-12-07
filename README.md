@@ -1,2 +1,2 @@
-# https-github.com-new
+https-github.com-new
 Belajar membuat web
